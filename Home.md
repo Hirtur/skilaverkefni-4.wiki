@@ -1,6 +1,9 @@
 1.dæmið heitir 5v power supply og er nota til að leiða rafmagn .
-2.
+
+2.Arduino Uno er örstýringarborð byggt á ATmega328P (gagnablað). Það er með 14 stafrænu inntak / úttakspinna (þar af 6 sem hægt er að nota sem PWM framleiðsla), 6 hliðstæður inntak, 16 MHz kvars kristal, USB tengingu, rafmagnstengi, ICSP haus og endurstillingarhnap.
+
 3.Analog merki er stöðug bylgja sem heldur áfram að breytast á tímabili. Stafræn merki er stak að eðlisfari. Grundvallarmunurinn á hliðstæðum og stafrænu merki er að hliðstæðum merki er táknað með sínusbylgjunum en stafrænu merkið er táknað með ferkantaða bylgjum.
+
 4.PWM stendur fyrir Pulse Width Modulation og það er tækni sem notuð er til að stjórna birtustig LED, hraðastýringu á DC mótor, stjórna servó mótor.
  
 
