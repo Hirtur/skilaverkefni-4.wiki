@@ -4,3 +4,6 @@
 4.PWM stendur fyrir Pulse Width Modulation og það er tækni sem notuð er til að stjórna birtustig LED, hraðastýringu á DC mótor, stjórna servó mótor.
  
 
+https://cdn.discordapp.com/attachments/631118811252260864/643824766897225758/20191112_143340.jpg
+
+https://cdn.discordapp.com/attachments/631118811252260864/643824665420103690/20191112_144805.jpg
